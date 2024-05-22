@@ -3,7 +3,7 @@
 <h4 align="center">Меня зовут <a href="https://github.com/Starostinvio" target="_blank">Андрей</a>, я <strong>Frontend Developer</strong></h4>
 
 
-<p align="center"><em>Занимаюсь разработкой <strong>WEB</strong> приложений, а так же<br/> кроссплатформенными мобильными приложениями на <strong>React Native</strong>.🖥️</em></p>
+<p align="center"><em>Занимаюсь разработкой <strong>WEB</strong> приложений, а так же<br/> мобильной разработкой на <strong>React Native</strong>.🖥️</em></p>
 <br/>
 <br/>
 

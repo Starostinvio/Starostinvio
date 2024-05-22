@@ -1,9 +1,9 @@
-<h3 align="center">Привет! Добро пожаловать на мой GitHub ! 👋</h3>
+<h3 align="center">Привет! Добро пожаловать в мой GitHub ! 👋</h3>
 
 <h4 align="center">Меня зовут <a href="https://github.com/Starostinvio" target="_blank">Андрей</a>, я <strong>Frontend Developer</strong></h4>
 
 
-<p align="center"><em>Занимаюсь разработкой клиентской части для <strong>WEB</strong> приложений, а так же<br/> кроссплатформенными мобильными приложениями на <strong>React Native</strong>.🖥️</em></p>
+<p align="center"><em>Занимаюсь разработкой <strong>WEB</strong> приложений, а так же<br/> кроссплатформенными мобильными приложениями на <strong>React Native</strong>.🖥️</em></p>
 <br/>
 <br/>
 

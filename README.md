@@ -3,7 +3,7 @@
 <h4 align="start">Меня зовут <a>Андрей</a> — я Frontend Developer 🖱️</h4>
 
 
-<p align="start">Занимаюсь разработкой <strong>WEB</strong> и кроссплатформенных мобильных приложений </p>
+<h4 align="start">Занимаюсь разработкой <strong>WEB</strong> и кроссплатформенных мобильных приложений </h4>
 <br/>
 
 
